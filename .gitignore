@@ -1,0 +1,10 @@
+node_modules
+out
+dist
+*.log
+.env
+.env.*
+
+# Personal data: only the blank template is ever committed
+personal/*
+!personal/about-me.example.json
